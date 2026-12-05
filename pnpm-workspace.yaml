@@ -18,7 +18,7 @@ overrides:
   '@vue/devtools-core': '8.0.3'
   'node-forge': '^1.4.0'
   'fast-xml-parser': '^5.3.5'
-  'tar': '^7.5.21'
+  'tar': '^8.0.0'
   '@isaacs/brace-expansion': '^5.0.1'
   'defu': '^6.1.5'
   'diff': '^8.0.3'
