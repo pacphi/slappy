@@ -3,7 +3,7 @@
   "version": "2.2.1",
   "type": "module",
   "private": true,
-  "packageManager": "pnpm@12.3.4",
+  "packageManager": "pnpm@12.10.0",
   "scripts": {
     "build": "nuxt build",
     "dev": "nuxt dev",
